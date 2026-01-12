@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Oxanium:wght@500;600;700&family=Manrope:wght@400;500;600&display=swap');
+
+:root {
+  --background: #090a0f;
+  --surface: #12151d;
+  --surface-alt: #191d28;
+  --border: rgba(255, 255, 255, 0.08);
+  --accent: #e8ff4a;
+  --accent-2: #ff5ea8;
+  --accent-3: #ffb347;
+  --text: #f5f7fb;
+  --muted: #9aa3b2;
+  --font-display: 'Oxanium', 'Manrope', sans-serif;
+  --font-body: 'Manrope', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--text);
+  background: var(--background);
+  min-height: 100vh;
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(232, 255, 74, 0.12), transparent 40%),
+    radial-gradient(circle at 80% 10%, rgba(255, 94, 168, 0.12), transparent 35%),
+    linear-gradient(140deg, rgba(255, 255, 255, 0.03), transparent 55%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.03),
+      rgba(255, 255, 255, 0.03) 1px,
+      transparent 1px,
+      transparent 36px
+    );
+}
+
+a {
+  color: inherit;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}

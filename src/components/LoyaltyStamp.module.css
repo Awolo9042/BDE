@@ -1,0 +1,19 @@
+.stamp {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  border: 2px dashed rgba(255, 255, 255, 0.12);
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  color: var(--muted);
+  background: rgba(18, 21, 29, 0.8);
+}
+
+.filled {
+  border-style: solid;
+  border-color: rgba(232, 255, 74, 0.7);
+  background: rgba(232, 255, 74, 0.12);
+  color: #e8ff4a;
+  box-shadow: inset 0 0 16px rgba(232, 255, 74, 0.2);
+}

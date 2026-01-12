@@ -1,0 +1,35 @@
+.page {
+  display: grid;
+  gap: 20px;
+}
+
+.header h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  letter-spacing: 1px;
+}
+
+.header p {
+  margin: 6px 0 0;
+  color: var(--muted);
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.actions button {
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(12, 14, 20, 0.8);
+  color: var(--text);
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.actions button:last-child {
+  border-color: rgba(255, 94, 168, 0.4);
+  color: #ff9ec9;
+}
